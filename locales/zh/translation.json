@@ -13,9 +13,9 @@
   },
   "baseFileInput": {
     "copyFailed": "复制失败： {{error}}",
-    "dropFileHere": "放下你的 {{type}} 这里",
+    "dropFileHere": "松开鼠标即可导入 {{type}}",
     "fileCopied": "文件已复制",
-    "selectFileDescription": "单击此处选择一个 {{type}} 在您的设备上，按 Ctrl+V 使用 {{type}} 从剪贴板中，或从桌面拖放文件"
+    "selectFileDescription": "点击选择本地 {{type}} 文件，或直接拖拽到此处，也可按 Ctrl+V 从剪贴板粘贴"
   },
   "categories": {
     "audio": {
@@ -58,7 +58,7 @@
       "description": "处理 PNG 图像的工具 - 将 PNG 转换为 JPG、创建透明 PNG、更改 PNG 颜色、裁剪、旋转、调整 PNG 大小等等。",
       "title": "PNG工具"
     },
-    "seeAll": "查看全部 {{title}}",
+    "seeAll": "浏览全部",
     "string": {
       "description": "处理文本的工具——将文本转换为图像、查找和替换文本、将文本拆分成片段、连接文本行、重复文本等等。",
       "title": "文本工具"
@@ -67,7 +67,7 @@
       "description": "处理时间和日期的工具——计算时差、在时区之间转换、格式化日期、生成日期序列等等。",
       "title": "时间工具"
     },
-    "try": "尝试 {{title}}",
+    "try": "{{title}}",
     "video": {
       "description": "处理视频的工具——从视频中提取帧、从视频创建 GIF、将视频转换为不同的格式等等。",
       "title": "视频工具"
@@ -85,24 +85,24 @@
     }
   },
   "hero": {
-    "brand": "QingJiao Tools",
-    "description": "使用 QingJiao Tools 提升您的工作效率，这是一款快速完成任务的终极工具包！数千个用户友好的实用程序，可直接通过浏览器编辑图像、文本、列表和数据。",
+    "brand": "零上传秒处理",
+    "description": "PDF、图像、音视频、JSON、CSV 与文本处理全部在本地浏览器运行。文件永不离开你的设备，打开即用、永久免费。",
     "examples": {
-      "calculateNumberSum": "计算数字和",
-      "changeGifSpeed": "更改 GIF 速度",
+      "calculateNumberSum": "数字求和",
+      "changeGifSpeed": "GIF 变速",
       "compressPng": "压缩 PNG",
-      "createTransparentImage": "创建透明图像",
-      "prettifyJson": "美化 JSON",
-      "sortList": "对列表进行排序",
+      "createTransparentImage": "透明 PNG",
+      "prettifyJson": "格式化 JSON",
+      "sortList": "列表排序",
       "splitPdf": "拆分 PDF",
-      "splitText": "拆分文本",
-      "trimVideo": "修剪视频"
+      "splitText": "文本拆分",
+      "trimVideo": "剪辑视频"
     },
     "search": {
-      "noResult": "未找到结果 请尝试调整搜索或筛选条件",
-      "placeholder": "搜索所有工具"
+      "noResult": "未找到匹配工具，试试更换关键词或格式名",
+      "placeholder": "搜索 130+ 本地工具…（PNG、PDF、JSON、视频）"
     },
-    "title": "快速完成工作"
+    "title": "全能本地工具箱"
   },
   "inputFooter": {
     "clear": "清除",
@@ -111,25 +111,25 @@
   },
   "list": {
     "group": {
-      "description": "世界上最简单的基于浏览器的列表项分组工具。输入您的列表并指定分组条件，即可将项目按逻辑分组。非常适合分类数据、组织信息或创建结构化列表。支持自定义分隔符和各种分组选项。",
-      "name": "团体",
+      "description": "在浏览器中按指定规则快速对列表项进行逻辑分组，支持自定义分隔符与多种分组策略。",
+      "name": "列表分组",
       "shortDescription": "按共同属性对列表项进行分组"
     },
     "reverse": {
-      "description": "这是一个基于浏览器的超级简单的应用程序，可以反向打印所有列表项。输入项可以用任意符号分隔，并且您还可以更改反向列表项的分隔符。",
-      "name": "撤销",
-      "shortDescription": "快速反转列表"
+      "description": "在浏览器中一键反转所有列表项的排列顺序，支持任意输入与输出分隔符。",
+      "name": "反转列表",
+      "shortDescription": "快速反转列表顺序"
     },
     "sort": {
-      "description": "这是一款基于浏览器的超级简单应用程序，可以对列表中的项目进行排序，并按升序或降序排列。您可以按字母顺序、数字或长度对项目进行排序。您还可以删除重复和空白的项目，以及修剪周围有空格的单个项目。您可以使用任何分隔符分隔输入列表项，也可以使用正则表达式分隔它们。此外，您还可以为排序后的输出列表创建新的分隔符。",
-      "name": "种类",
+      "description": "按字母、数字或长度对列表进行升序/降序排列，同时支持去重、去空行和自定义分隔符。",
+      "name": "列表排序",
       "shortDescription": "快速对列表进行排序"
     }
   },
   "navbar": {
     "buyMeACoffee": "请我喝杯咖啡",
-    "hireMe": "雇用我",
-    "home": "家",
+    "hireMe": "联系合作",
+    "home": "首页",
     "tools": "工具"
   },
   "number": {
@@ -257,7 +257,7 @@
     "noResultsTitle": "未找到工具"
   },
   "userTypes": {
-    "developers": "开发人员",
-    "generalUsers": "普通用户"
+    "developers": "开发者",
+    "generalUsers": "日常效率"
   }
 }
